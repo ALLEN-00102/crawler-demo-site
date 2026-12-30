@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>静态站点资源清单 - 爬虫演示站</title>
+  <meta name="description" content="列出本页可下载的文件与可播放的视频，供爬虫脚本抓取资源链接示例。">
+  <meta name="author" content="Demo Site">
+  <meta property="og:title" content="静态站点资源清单">
+  <meta property="og:type" content="article">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html">← 返回首页</a>
+  </header>
+
+  <main class="container">
+    <article class="post" data-id="3">
+      <p class="breadcrumb"><a href="../index.html">首页</a> / 文章 / 静态站点资源清单</p>
+      <h1>静态站点资源清单</h1>
+      <p class="post-meta">
+        <span>分类：资源说明</span>
+        <span>发布日期：2026-12-24</span>
+        <span>标签：<span class="tag">资源</span> <span class="tag">下载</span> <span class="tag">视频</span></span>
+      </p>
+
+      <section class="post-body">
+        <p>本站是一个纯静态站点，所有资源都放在仓库目录中，可通过相对路径直接访问。视频位于 <code>assets/videos/</code>，下载文件位于 <code>assets/files/</code>。</p>
+        <p>除了网页正文，站点还提供一份结构化数据文件 <code>data/articles.json</code>，脚本可以直接解析其中的文章列表、视频与下载链接。</p>
+        <p>爬虫在页面上可以抓取到三类资源链接：<code>&lt;video src&gt;</code> 视频地址、<code>&lt;a href download&gt;</code> 下载地址，以及文章之间的互相链接。</p>
+      </section>
+
+      <nav class="related">
+        <h2>相关文章</h2>
+        <ul>
+          <li><a href="post-1.html">认识网页结构</a></li>
+          <li><a href="post-2.html">爬虫是怎么工作的</a></li>
+        </ul>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>爬虫演示站 · 仅供教学演示使用</p>
+  </footer>
+</body>
+</html>

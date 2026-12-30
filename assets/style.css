@@ -1,0 +1,104 @@
+:root {
+  --bg: #f5f7fa;
+  --card: #ffffff;
+  --text: #1f2933;
+  --muted: #64727f;
+  --primary: #1e6fff;
+  --border: #e4e9ef;
+  --radius: 14px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+.container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+  padding: 16px 0;
+}
+.site-header .container { display: flex; align-items: center; }
+.brand { font-weight: 700; color: var(--primary); text-decoration: none; font-size: 18px; }
+
+.hero { padding: 40px 0 10px; }
+.hero h1 { font-size: 30px; margin-bottom: 10px; }
+.hero p { color: var(--muted); max-width: 640px; }
+
+section.block { margin: 36px 0; }
+section.block > h2 {
+  font-size: 22px; margin-bottom: 16px; padding-left: 12px;
+  border-left: 4px solid var(--primary);
+}
+
+/* 视频画廊 */
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+.video-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.video-card video { width: 100%; display: block; background: #000; }
+.video-card .info { padding: 14px 16px; }
+.video-card .info h3 { font-size: 16px; margin-bottom: 4px; }
+.video-card .info p { font-size: 13px; color: var(--muted); }
+
+/* 文章列表 */
+.article-list { display: grid; gap: 16px; }
+.article-item {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+}
+.article-item h3 { font-size: 18px; margin-bottom: 6px; }
+.article-item h3 a { color: var(--text); text-decoration: none; }
+.article-item h3 a:hover { color: var(--primary); }
+.article-item .meta { font-size: 13px; color: var(--muted); margin-bottom: 8px; }
+.article-item p.summary { font-size: 14px; }
+
+.tag {
+  display: inline-block; background: #eef4ff; color: var(--primary);
+  border-radius: 6px; padding: 1px 8px; font-size: 12px; margin-right: 6px;
+}
+
+/* 下载区 */
+.download-list { display: grid; gap: 12px; }
+.download-item {
+  display: flex; justify-content: space-between; align-items: center;
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 16px 20px;
+}
+.download-item .name { font-size: 15px; }
+.download-item .src { font-size: 12px; color: var(--muted); }
+.btn {
+  text-decoration: none; background: var(--primary); color: #fff;
+  padding: 8px 16px; border-radius: 8px; font-size: 14px; white-space: nowrap;
+}
+.btn:hover { background: #155cd6; }
+
+/* 详情页 */
+.post { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px; margin: 28px 0; }
+.breadcrumb { font-size: 13px; color: var(--muted); margin-bottom: 12px; }
+.breadcrumb a { color: var(--primary); text-decoration: none; }
+.post h1 { font-size: 26px; margin-bottom: 12px; }
+.post-meta { font-size: 13px; color: var(--muted); margin-bottom: 20px; display: flex; gap: 18px; flex-wrap: wrap; }
+.post-body p { margin-bottom: 14px; }
+.post-body code { background: #f0f3f7; border-radius: 4px; padding: 1px 6px; font-size: 13px; }
+.related { margin-top: 26px; padding-top: 18px; border-top: 1px solid var(--border); }
+.related h2 { font-size: 17px; margin-bottom: 10px; }
+.related ul { padding-left: 20px; }
+.related a { color: var(--primary); text-decoration: none; }
+
+.site-footer { text-align: center; color: var(--muted); font-size: 13px; padding: 30px 0; }

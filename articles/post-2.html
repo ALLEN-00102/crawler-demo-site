@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>爬虫是怎么工作的 - 爬虫演示站</title>
+  <meta name="description" content="说明请求、解析、提取与存储的基本流程，供爬虫脚本抓取详情页示例。">
+  <meta name="author" content="Demo Site">
+  <meta property="og:title" content="爬虫是怎么工作的">
+  <meta property="og:type" content="article">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html">← 返回首页</a>
+  </header>
+
+  <main class="container">
+    <article class="post" data-id="2">
+      <p class="breadcrumb"><a href="../index.html">首页</a> / 文章 / 爬虫是怎么工作的</p>
+      <h1>爬虫是怎么工作的</h1>
+      <p class="post-meta">
+        <span>分类：网络基础</span>
+        <span>发布日期：2026-12-22</span>
+        <span>标签：<span class="tag">爬虫</span> <span class="tag">HTTP</span> <span class="tag">流程</span></span>
+      </p>
+
+      <section class="post-body">
+        <p>爬虫的基本流程可以分成四步：向服务器发起请求、收到并解析 HTML 页面、从页面中提取目标数据、最后把数据保存到文件或数据库。</p>
+        <p>请求阶段需要构造正确的网址和请求头；解析阶段常用 HTML 解析器按标签、类名或属性定位元素；提取阶段把标题、正文、链接等字段一一取出；存储阶段可以写成 CSV、JSON 或存入表格。</p>
+        <p>编写脚本时应遵守站点规则，控制访问频率，只抓取公开且允许采集的内容。</p>
+      </section>
+
+      <nav class="related">
+        <h2>相关文章</h2>
+        <ul>
+          <li><a href="post-1.html">认识网页结构</a></li>
+          <li><a href="post-3.html">静态站点资源清单</a></li>
+        </ul>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>爬虫演示站 · 仅供教学演示使用</p>
+  </footer>
+</body>
+</html>

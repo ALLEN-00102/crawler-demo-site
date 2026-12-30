@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>爬虫演示站 · 视频 / 文件 / 可抓取内容</title>
+  <meta name="description" content="一个用于爬虫教学演示的静态站点，包含视频画廊、文章列表、可下载文件与结构化 JSON 数据，供脚本抓取练习。">
+  <meta name="author" content="Demo Site">
+  <meta name="keywords" content="爬虫, 演示, 静态站点, HTML, 视频, 下载">
+  <meta property="og:title" content="爬虫演示站">
+  <meta property="og:description" content="视频、文件与可抓取内容的教学演示站。">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">🐞 爬虫演示站</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>爬虫教学演示站</h1>
+      <p>本站是纯静态站点，包含可播放的视频、可下载的文件，以及可供爬虫脚本抓取的文章列表、详情页和结构化数据。页面结构语义化，方便练习按标签提取信息。</p>
+    </section>
+
+    <!-- ===== 视频画廊 ===== -->
+    <section class="block" id="videos">
+      <h2>视频画廊</h2>
+      <div class="video-grid">
+        <figure class="video-card" data-video-id="1">
+          <video controls preload="metadata" src="assets/videos/video-1.mp4" poster="assets/videos/video-1.mp4">
+            你的浏览器不支持 HTML5 视频。
+          </video>
+          <figcaption class="info">
+            <h3>演示视频 01</h3>
+            <p>时长 5 秒 · MP4 · 用于演示 video 标签抓取</p>
+          </figcaption>
+        </figure>
+
+        <figure class="video-card" data-video-id="2">
+          <video controls preload="metadata" src="assets/videos/video-2.mp4">
+            你的浏览器不支持 HTML5 视频。
+          </video>
+          <figcaption class="info">
+            <h3>演示视频 02</h3>
+            <p>时长 5 秒 · MP4 · 用于演示 video 标签抓取</p>
+          </figcaption>
+        </figure>
+
+        <figure class="video-card" data-video-id="3">
+          <video controls preload="metadata" src="assets/videos/video-3.mp4">
+            你的浏览器不支持 HTML5 视频。
+          </video>
+          <figcaption class="info">
+            <h3>演示视频 03</h3>
+            <p>时长 5 秒 · MP4 · 用于演示 video 标签抓取</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== 文章列表（供爬虫抓取列表 + 详情） ===== -->
+    <section class="block" id="articles">
+      <h2>文章列表</h2>
+      <div class="article-list">
+        <article class="article-item" data-id="1">
+          <h3><a href="articles/post-1.html">认识网页结构</a></h3>
+          <p class="meta">分类：HTML基础 · 发布日期：2026-12-20 · 标签：<span class="tag">HTML</span><span class="tag">结构</span><span class="tag">入门</span></p>
+          <p class="summary">介绍标题、段落、链接与列表等常见网页元素。</p>
+        </article>
+
+        <article class="article-item" data-id="2">
+          <h3><a href="articles/post-2.html">爬虫是怎么工作的</a></h3>
+          <p class="meta">分类：网络基础 · 发布日期：2026-12-22 · 标签：<span class="tag">爬虫</span><span class="tag">HTTP</span><span class="tag">流程</span></p>
+          <p class="summary">说明请求、解析、提取与存储的基本流程。</p>
+        </article>
+
+        <article class="article-item" data-id="3">
+          <h3><a href="articles/post-3.html">静态站点资源清单</a></h3>
+          <p class="meta">分类：资源说明 · 发布日期：2026-12-24 · 标签：<span class="tag">资源</span><span class="tag">下载</span><span class="tag">视频</span></p>
+          <p class="summary">列出本页可下载的文件与可播放的视频。</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== 下载区 ===== -->
+    <section class="block" id="downloads">
+      <h2>可下载文件</h2>
+      <div class="download-list">
+        <div class="download-item">
+          <div>
+            <div class="name">说明文本 notes.txt</div>
+            <div class="src">assets/files/notes.txt</div>
+          </div>
+          <a class="btn" href="assets/files/notes.txt" download>下载</a>
+        </div>
+        <div class="download-item">
+          <div>
+            <div class="name">文章清单 articles.csv</div>
+            <div class="src">assets/files/articles.csv</div>
+          </div>
+          <a class="btn" href="assets/files/articles.csv" download>下载</a>
+        </div>
+        <div class="download-item">
+          <div>
+            <div class="name">结构化数据 articles.json</div>
+            <div class="src">data/articles.json</div>
+          </div>
+          <a class="btn" href="data/articles.json" download>下载</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>爬虫演示站 · 仅供教学演示使用 · <a href="robots.txt">robots.txt</a> · <a href="sitemap.xml">sitemap.xml</a></p>
+  </footer>
+</body>
+</html>

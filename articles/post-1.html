@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>认识网页结构 - 爬虫演示站</title>
+  <meta name="description" content="介绍标题、段落、链接与列表等常见网页元素，供爬虫脚本抓取详情页示例。">
+  <meta name="author" content="Demo Site">
+  <meta property="og:title" content="认识网页结构">
+  <meta property="og:type" content="article">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html">← 返回首页</a>
+  </header>
+
+  <main class="container">
+    <article class="post" data-id="1">
+      <p class="breadcrumb"><a href="../index.html">首页</a> / 文章 / 认识网页结构</p>
+      <h1>认识网页结构</h1>
+      <p class="post-meta">
+        <span>分类：HTML基础</span>
+        <span>发布日期：2026-12-20</span>
+        <span>标签：<span class="tag">HTML</span> <span class="tag">结构</span> <span class="tag">入门</span></span>
+      </p>
+
+      <section class="post-body">
+        <p>一个普通的网页通常由标题、段落、图片、链接和列表等元素组成。浏览器把这些元素解析成文档对象模型（DOM），爬虫脚本正是通过读取这个结构来提取需要的信息。</p>
+        <p>标题使用 <code>&lt;h1&gt;</code> 到 <code>&lt;h6&gt;</code>，段落使用 <code>&lt;p&gt;</code>，链接使用 <code>&lt;a href="..."&gt;</code>。语义化标签让页面含义更清晰，也方便脚本按标签定位内容。</p>
+        <p>在抓取详情页时，常见的目标包括：文章标题、发布日期、正文段落、标签，以及页面上指向其他文章的相关链接。</p>
+      </section>
+
+      <nav class="related">
+        <h2>相关文章</h2>
+        <ul>
+          <li><a href="post-2.html">爬虫是怎么工作的</a></li>
+          <li><a href="post-3.html">静态站点资源清单</a></li>
+        </ul>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>爬虫演示站 · 仅供教学演示使用</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,43 @@
+{
+  "site": "爬虫演示站",
+  "generated": "2026-12-30",
+  "articles": [
+    {
+      "id": 1,
+      "title": "认识网页结构",
+      "category": "HTML基础",
+      "date": "2026-12-20",
+      "url": "articles/post-1.html",
+      "summary": "介绍标题、段落、链接与列表等常见网页元素。",
+      "tags": ["HTML", "结构", "入门"]
+    },
+    {
+      "id": 2,
+      "title": "爬虫是怎么工作的",
+      "category": "网络基础",
+      "date": "2026-12-22",
+      "url": "articles/post-2.html",
+      "summary": "说明请求、解析、提取与存储的基本流程。",
+      "tags": ["爬虫", "HTTP", "流程"]
+    },
+    {
+      "id": 3,
+      "title": "静态站点资源清单",
+      "category": "资源说明",
+      "date": "2026-12-24",
+      "url": "articles/post-3.html",
+      "summary": "列出本页可下载的文件与可播放的视频。",
+      "tags": ["资源", "下载", "视频"]
+    }
+  ],
+  "videos": [
+    { "id": 1, "title": "演示视频 01", "src": "assets/videos/video-1.mp4", "duration": "5s" },
+    { "id": 2, "title": "演示视频 02", "src": "assets/videos/video-2.mp4", "duration": "5s" },
+    { "id": 3, "title": "演示视频 03", "src": "assets/videos/video-3.mp4", "duration": "5s" }
+  ],
+  "downloads": [
+    { "name": "说明文本 notes.txt", "src": "assets/files/notes.txt" },
+    { "name": "文章清单 articles.csv", "src": "assets/files/articles.csv" },
+    { "name": "结构化数据 articles.json", "src": "data/articles.json" }
+  ]
+}
